@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ClaudeCodeEditorTabs">
+    <option name="activeSessionId" value="ea17b7d5-8d19-44f3-b8a3-5601186f4c1f" />
+    <option name="openSessionIds">
+      <list>
+        <option value="b15561d8-9a7b-4897-af50-9899dd4c41b7" />
+        <option value="ea17b7d5-8d19-44f3-b8a3-5601186f4c1f" />
+      </list>
+    </option>
+    <option name="sessionPaths">
+      <map>
+        <entry key="b15561d8-9a7b-4897-af50-9899dd4c41b7" value="/sessions/ce98e6f4-eebe-4040-83b0-7c984ea4bd64" />
+        <entry key="ea17b7d5-8d19-44f3-b8a3-5601186f4c1f" value="/sessions/new" />
+      </map>
+    </option>
+    <option name="sessionTitles">
+      <map>
+        <entry key="b15561d8-9a7b-4897-af50-9899dd4c41b7" value="unutar mainactivity postaviti dva checkboxa, image" />
+        <entry key="ea17b7d5-8d19-44f3-b8a3-5601186f4c1f" value="Claude Code" />
+      </map>
+    </option>
+  </component>
+</project>
